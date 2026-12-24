@@ -1,14 +1,14 @@
 class: Plane
 id: Rafale-C
 carrier_capable: false
-description: Rafale C multirole fighter (community mod).
+description: Dassault Rafale C multirole fighter, from the FR3D Rafale mod (v2.01).
 introduced: 2006
 manufacturer: Dassault
 origin: France
 price: 24
 role: Multirole Fighter
 variants:
-  Rafale C: {}
+  Rafale C (FR3D v2.01): {}
 tasks:
   BARCAP: 700
   TARCAP: 700

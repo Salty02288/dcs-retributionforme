@@ -1,14 +1,14 @@
 class: Plane
 id: Eurofighter
 carrier_capable: false
-description: Eurofighter Typhoon multirole fighter (community mod).
+description: EF2000 multirole fighter, from the EF2000 mod (v2.1).
 introduced: 2003
 manufacturer: Eurofighter
 origin: Europe
 price: 26
 role: Multirole Fighter
 variants:
-  Eurofighter Typhoon (mod): {}
+  EF2000 v2.1: {}
 tasks:
   BARCAP: 700
   TARCAP: 700

@@ -13,7 +13,7 @@ price: 10
 role: Carrier-based Attack
 gunfighter: true
 variants:
-  A-7E Corsair II (CII): {}
+  A-7E Corsair II v1.01: {}
 tasks:
   BAI: 660
   CAS: 660

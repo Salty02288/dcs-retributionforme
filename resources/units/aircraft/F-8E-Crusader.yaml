@@ -24,7 +24,7 @@ role: Carrier-based Interceptor
 max_range: 394    # combat range without droptanks [nmi]
 gunfighter: true
 variants:
-  F-8E Crusader (mod): {}
+  F-8E Crusader v1.21: {}
 tasks:
   BARCAP: 300
   TARCAP: 300
