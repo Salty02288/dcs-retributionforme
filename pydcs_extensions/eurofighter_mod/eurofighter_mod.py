@@ -115,7 +115,7 @@ class Eurofighter(PlaneType):
     chaff_charge_size = 1
     flare_charge_size = 1
     tacan = True
-    category = "Interceptor"  #{78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}
+    category = "Interceptor"  # {78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}
     radio_frequency = 127.5
 
     panel_radio = {
@@ -144,7 +144,7 @@ class Eurofighter(PlaneType):
                 21: 127.5,
                 22: 127.5,
                 23: 127.5,
-                24: 127.5
+                24: 127.5,
             },
         },
         2: {
@@ -172,7 +172,7 @@ class Eurofighter(PlaneType):
                 21: 251,
                 22: 251,
                 23: 251,
-                24: 251
+                24: 251,
             },
         },
     }
@@ -219,7 +219,10 @@ class Eurofighter(PlaneType):
 
     class Pylon1:
         IrisT = (1, WeaponsEurofighter.IrisT)
-        Flight_Profile_Recorder_Pod__FPR_ = (1, WeaponsEurofighter.Flight_Profile_Recorder_Pod__FPR_)
+        Flight_Profile_Recorder_Pod__FPR_ = (
+            1,
+            WeaponsEurofighter.Flight_Profile_Recorder_Pod__FPR_,
+        )
         CATM_2000 = (1, WeaponsEurofighter.CATM_2000)
         CATM_2000_BOGUS = (1, WeaponsEurofighter.CATM_2000_BOGUS)
         AIM_132_ASRAAM = (1, WeaponsEurofighter.AIM_132_ASRAAM)
@@ -233,13 +236,28 @@ class Eurofighter(PlaneType):
         AN_ASQ_T50_TCTS_Pod___ACMI_Pod = (1, Weapons.AN_ASQ_T50_TCTS_Pod___ACMI_Pod)
 
     class Pylon2:
-        GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb = (2, WeaponsEurofighter.GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb)
-        GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb__Inert_ = (2, WeaponsEurofighter.GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb__Inert_)
-        Paveway_IV___500lb_Laser_GPS_Guided_Bomb = (2, WeaponsEurofighter.Paveway_IV___500lb_Laser_GPS_Guided_Bomb)
-        GBU_54_V_1_B___LJDAM__500lb_Laser__GPS_Guided_Bomb_LD = (2, Weapons.GBU_54_V_1_B___LJDAM__500lb_Laser__GPS_Guided_Bomb_LD)
+        GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb = (
+            2,
+            WeaponsEurofighter.GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb,
+        )
+        GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb__Inert_ = (
+            2,
+            WeaponsEurofighter.GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb__Inert_,
+        )
+        Paveway_IV___500lb_Laser_GPS_Guided_Bomb = (
+            2,
+            WeaponsEurofighter.Paveway_IV___500lb_Laser_GPS_Guided_Bomb,
+        )
+        GBU_54_V_1_B___LJDAM__500lb_Laser__GPS_Guided_Bomb_LD = (
+            2,
+            Weapons.GBU_54_V_1_B___LJDAM__500lb_Laser__GPS_Guided_Bomb_LD,
+        )
         Météor = (2, WeaponsEurofighter.Météor)
         IrisT = (2, WeaponsEurofighter.IrisT)
-        Flight_Profile_Recorder_Pod__FPR_ = (2, WeaponsEurofighter.Flight_Profile_Recorder_Pod__FPR_)
+        Flight_Profile_Recorder_Pod__FPR_ = (
+            2,
+            WeaponsEurofighter.Flight_Profile_Recorder_Pod__FPR_,
+        )
         CATM_2000 = (2, WeaponsEurofighter.CATM_2000)
         CATM_2000_BOGUS = (2, WeaponsEurofighter.CATM_2000_BOGUS)
         AIM_132_ASRAAM = (2, WeaponsEurofighter.AIM_132_ASRAAM)
@@ -252,10 +270,22 @@ class Eurofighter(PlaneType):
         Fuel_Tank_1000L = (3, WeaponsEurofighter.Fuel_Tank_1000L)
 
     class Pylon4:
-        GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb = (4, WeaponsEurofighter.GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb)
-        GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb__Inert_ = (4, WeaponsEurofighter.GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb__Inert_)
-        Paveway_IV___500lb_Laser_GPS_Guided_Bomb = (4, WeaponsEurofighter.Paveway_IV___500lb_Laser_GPS_Guided_Bomb)
-        GBU_54_V_1_B___LJDAM__500lb_Laser__GPS_Guided_Bomb_LD = (4, Weapons.GBU_54_V_1_B___LJDAM__500lb_Laser__GPS_Guided_Bomb_LD)
+        GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb = (
+            4,
+            WeaponsEurofighter.GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb,
+        )
+        GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb__Inert_ = (
+            4,
+            WeaponsEurofighter.GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb__Inert_,
+        )
+        Paveway_IV___500lb_Laser_GPS_Guided_Bomb = (
+            4,
+            WeaponsEurofighter.Paveway_IV___500lb_Laser_GPS_Guided_Bomb,
+        )
+        GBU_54_V_1_B___LJDAM__500lb_Laser__GPS_Guided_Bomb_LD = (
+            4,
+            Weapons.GBU_54_V_1_B___LJDAM__500lb_Laser__GPS_Guided_Bomb_LD,
+        )
 
     class Pylon5:
         Météor = (5, WeaponsEurofighter.Météor)
@@ -286,24 +316,51 @@ class Eurofighter(PlaneType):
         Mica_EM = (9, WeaponsEurofighter.Mica_EM)
 
     class Pylon10:
-        GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb = (10, WeaponsEurofighter.GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb)
-        GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb__Inert_ = (10, WeaponsEurofighter.GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb__Inert_)
-        Paveway_IV___500lb_Laser_GPS_Guided_Bomb = (10, WeaponsEurofighter.Paveway_IV___500lb_Laser_GPS_Guided_Bomb)
-        GBU_54_V_1_B___LJDAM__500lb_Laser__GPS_Guided_Bomb_LD = (10, Weapons.GBU_54_V_1_B___LJDAM__500lb_Laser__GPS_Guided_Bomb_LD)
+        GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb = (
+            10,
+            WeaponsEurofighter.GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb,
+        )
+        GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb__Inert_ = (
+            10,
+            WeaponsEurofighter.GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb__Inert_,
+        )
+        Paveway_IV___500lb_Laser_GPS_Guided_Bomb = (
+            10,
+            WeaponsEurofighter.Paveway_IV___500lb_Laser_GPS_Guided_Bomb,
+        )
+        GBU_54_V_1_B___LJDAM__500lb_Laser__GPS_Guided_Bomb_LD = (
+            10,
+            Weapons.GBU_54_V_1_B___LJDAM__500lb_Laser__GPS_Guided_Bomb_LD,
+        )
 
     class Pylon11:
         Fuel_Tank_1000L = (11, WeaponsEurofighter.Fuel_Tank_1000L)
 
     class Pylon12:
-        GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb = (12, WeaponsEurofighter.GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb)
-        GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb__Inert_ = (12, WeaponsEurofighter.GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb__Inert_)
-        Paveway_IV___500lb_Laser_GPS_Guided_Bomb = (12, WeaponsEurofighter.Paveway_IV___500lb_Laser_GPS_Guided_Bomb)
-        GBU_54_V_1_B___LJDAM__500lb_Laser__GPS_Guided_Bomb_LD = (12, Weapons.GBU_54_V_1_B___LJDAM__500lb_Laser__GPS_Guided_Bomb_LD)
+        GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb = (
+            12,
+            WeaponsEurofighter.GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb,
+        )
+        GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb__Inert_ = (
+            12,
+            WeaponsEurofighter.GBU_48_Enhanced_Paveway_II___1000lb_Laser_Guided_Bomb__Inert_,
+        )
+        Paveway_IV___500lb_Laser_GPS_Guided_Bomb = (
+            12,
+            WeaponsEurofighter.Paveway_IV___500lb_Laser_GPS_Guided_Bomb,
+        )
+        GBU_54_V_1_B___LJDAM__500lb_Laser__GPS_Guided_Bomb_LD = (
+            12,
+            Weapons.GBU_54_V_1_B___LJDAM__500lb_Laser__GPS_Guided_Bomb_LD,
+        )
         Météor = (12, WeaponsEurofighter.Météor)
         IrisT = (12, WeaponsEurofighter.IrisT)
         CATM_2000 = (12, WeaponsEurofighter.CATM_2000)
         CATM_2000_BOGUS = (12, WeaponsEurofighter.CATM_2000_BOGUS)
-        Flight_Profile_Recorder_Pod__FPR_ = (12, WeaponsEurofighter.Flight_Profile_Recorder_Pod__FPR_)
+        Flight_Profile_Recorder_Pod__FPR_ = (
+            12,
+            WeaponsEurofighter.Flight_Profile_Recorder_Pod__FPR_,
+        )
         AIM_132_ASRAAM = (12, WeaponsEurofighter.AIM_132_ASRAAM)
         AIM_9M_Sidewinder_IR_AAM = (12, Weapons.AIM_9M_Sidewinder_IR_AAM)
         MBDA_Meteor = (12, WeaponsEurofighter.MBDA_Meteor)
@@ -312,7 +369,10 @@ class Eurofighter(PlaneType):
 
     class Pylon13:
         IrisT = (13, WeaponsEurofighter.IrisT)
-        Flight_Profile_Recorder_Pod__FPR_ = (13, WeaponsEurofighter.Flight_Profile_Recorder_Pod__FPR_)
+        Flight_Profile_Recorder_Pod__FPR_ = (
+            13,
+            WeaponsEurofighter.Flight_Profile_Recorder_Pod__FPR_,
+        )
         CATM_2000 = (13, WeaponsEurofighter.CATM_2000)
         CATM_2000_BOGUS = (13, WeaponsEurofighter.CATM_2000_BOGUS)
         AIM_132_ASRAAM = (13, WeaponsEurofighter.AIM_132_ASRAAM)
@@ -330,5 +390,17 @@ class Eurofighter(PlaneType):
 
     pylons: Set[int] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14}
 
-    tasks = [task.CAP, task.Escort, task.FighterSweep, task.Intercept, task.Reconnaissance, task.GroundAttack, task.CAS, task.AFAC, task.SEAD, task.RunwayAttack, task.AntishipStrike]
+    tasks = [
+        task.CAP,
+        task.Escort,
+        task.FighterSweep,
+        task.Intercept,
+        task.Reconnaissance,
+        task.GroundAttack,
+        task.CAS,
+        task.AFAC,
+        task.SEAD,
+        task.RunwayAttack,
+        task.AntishipStrike,
+    ]
     task_default = task.CAP
