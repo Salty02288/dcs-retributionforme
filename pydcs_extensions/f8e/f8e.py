@@ -3,9 +3,12 @@ from typing import Any, Dict, Set
 from dcs import task
 from dcs.planes import PlaneType
 from dcs.unitpropertydescription import UnitPropertyDescription
-import sys; sys.path.insert(0,'r')
+import sys
+
+sys.path.insert(0, "r")
 from game import persistency
-persistency._dcs_saved_game_folder="/tmp/sg"
+
+persistency._dcs_saved_game_folder = "/tmp/sg"
 import pydcs_extensions
 from dcs.weapons_data import Weapons
 
@@ -243,7 +246,7 @@ class F_8E_Crusader(PlaneType):
     charge_total = 60
     chaff_charge_size = 1
     flare_charge_size = 1
-    category = "Interceptor"  #{78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}
+    category = "Interceptor"  # {78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}
 
     panel_radio = {
         1: {
@@ -267,7 +270,7 @@ class F_8E_Crusader(PlaneType):
                 17: 251,
                 18: 251,
                 19: 251,
-                20: 251
+                20: 251,
             },
         },
     }
@@ -304,9 +307,18 @@ class F_8E_Crusader(PlaneType):
         _2_x_Zuni__DCS_Mk_24_HE_ = (1, WeaponsF8E._2_x_Zuni__DCS_Mk_24_HE_)
         Y_rack_upper_AIM_9B = (1, WeaponsF8E.Y_rack_upper_AIM_9B)
         Y_rack_upper_AIM_9C = (1, WeaponsF8E.Y_rack_upper_AIM_9C)
-        Y_rack_upper_AIM_9D_slot__DCS_AIM_9J_substitute_ = (1, WeaponsF8E.Y_rack_upper_AIM_9D_slot__DCS_AIM_9J_substitute_)
-        Y_rack_upper_AIM_9J__additional_game_option_ = (1, WeaponsF8E.Y_rack_upper_AIM_9J__additional_game_option_)
-        Y_rack_upper_2_x_Zuni__DCS_Mk_24_HE_ = (1, WeaponsF8E.Y_rack_upper_2_x_Zuni__DCS_Mk_24_HE_)
+        Y_rack_upper_AIM_9D_slot__DCS_AIM_9J_substitute_ = (
+            1,
+            WeaponsF8E.Y_rack_upper_AIM_9D_slot__DCS_AIM_9J_substitute_,
+        )
+        Y_rack_upper_AIM_9J__additional_game_option_ = (
+            1,
+            WeaponsF8E.Y_rack_upper_AIM_9J__additional_game_option_,
+        )
+        Y_rack_upper_2_x_Zuni__DCS_Mk_24_HE_ = (
+            1,
+            WeaponsF8E.Y_rack_upper_2_x_Zuni__DCS_Mk_24_HE_,
+        )
 
     class Pylon2:
         LAU_7___AIM_9B_Sidewinder_IR_AAM = (2, Weapons.LAU_7___AIM_9B_Sidewinder_IR_AAM)
@@ -320,23 +332,50 @@ class F_8E_Crusader(PlaneType):
         _2_x_Zuni__DCS_Mk_24_HE__ = (2, WeaponsF8E._2_x_Zuni__DCS_Mk_24_HE__)
         Y_rack_upper_AIM_9B_ = (2, WeaponsF8E.Y_rack_upper_AIM_9B_)
         Y_rack_upper_AIM_9C_ = (2, WeaponsF8E.Y_rack_upper_AIM_9C_)
-        Y_rack_upper_AIM_9D_slot__DCS_AIM_9J_substitute__ = (2, WeaponsF8E.Y_rack_upper_AIM_9D_slot__DCS_AIM_9J_substitute__)
-        Y_rack_upper_AIM_9J__additional_game_option__ = (2, WeaponsF8E.Y_rack_upper_AIM_9J__additional_game_option__)
-        Y_rack_upper_2_x_Zuni__DCS_Mk_24_HE__ = (2, WeaponsF8E.Y_rack_upper_2_x_Zuni__DCS_Mk_24_HE__)
+        Y_rack_upper_AIM_9D_slot__DCS_AIM_9J_substitute__ = (
+            2,
+            WeaponsF8E.Y_rack_upper_AIM_9D_slot__DCS_AIM_9J_substitute__,
+        )
+        Y_rack_upper_AIM_9J__additional_game_option__ = (
+            2,
+            WeaponsF8E.Y_rack_upper_AIM_9J__additional_game_option__,
+        )
+        Y_rack_upper_2_x_Zuni__DCS_Mk_24_HE__ = (
+            2,
+            WeaponsF8E.Y_rack_upper_2_x_Zuni__DCS_Mk_24_HE__,
+        )
 
     class Pylon3:
         Y_rack_lower_AIM_9B = (3, WeaponsF8E.Y_rack_lower_AIM_9B)
         Y_rack_lower_AIM_9C = (3, WeaponsF8E.Y_rack_lower_AIM_9C)
-        Y_rack_lower_AIM_9D_slot__DCS_AIM_9J_substitute_ = (3, WeaponsF8E.Y_rack_lower_AIM_9D_slot__DCS_AIM_9J_substitute_)
-        Y_rack_lower_AIM_9J__additional_game_option_ = (3, WeaponsF8E.Y_rack_lower_AIM_9J__additional_game_option_)
-        Y_rack_lower_2_x_Zuni__DCS_Mk_24_HE_ = (3, WeaponsF8E.Y_rack_lower_2_x_Zuni__DCS_Mk_24_HE_)
+        Y_rack_lower_AIM_9D_slot__DCS_AIM_9J_substitute_ = (
+            3,
+            WeaponsF8E.Y_rack_lower_AIM_9D_slot__DCS_AIM_9J_substitute_,
+        )
+        Y_rack_lower_AIM_9J__additional_game_option_ = (
+            3,
+            WeaponsF8E.Y_rack_lower_AIM_9J__additional_game_option_,
+        )
+        Y_rack_lower_2_x_Zuni__DCS_Mk_24_HE_ = (
+            3,
+            WeaponsF8E.Y_rack_lower_2_x_Zuni__DCS_Mk_24_HE_,
+        )
 
     class Pylon4:
         Y_rack_lower_AIM_9B_ = (4, WeaponsF8E.Y_rack_lower_AIM_9B_)
         Y_rack_lower_AIM_9C_ = (4, WeaponsF8E.Y_rack_lower_AIM_9C_)
-        Y_rack_lower_AIM_9D_slot__DCS_AIM_9J_substitute__ = (4, WeaponsF8E.Y_rack_lower_AIM_9D_slot__DCS_AIM_9J_substitute__)
-        Y_rack_lower_AIM_9J__additional_game_option__ = (4, WeaponsF8E.Y_rack_lower_AIM_9J__additional_game_option__)
-        Y_rack_lower_2_x_Zuni__DCS_Mk_24_HE__ = (4, WeaponsF8E.Y_rack_lower_2_x_Zuni__DCS_Mk_24_HE__)
+        Y_rack_lower_AIM_9D_slot__DCS_AIM_9J_substitute__ = (
+            4,
+            WeaponsF8E.Y_rack_lower_AIM_9D_slot__DCS_AIM_9J_substitute__,
+        )
+        Y_rack_lower_AIM_9J__additional_game_option__ = (
+            4,
+            WeaponsF8E.Y_rack_lower_AIM_9J__additional_game_option__,
+        )
+        Y_rack_lower_2_x_Zuni__DCS_Mk_24_HE__ = (
+            4,
+            WeaponsF8E.Y_rack_lower_2_x_Zuni__DCS_Mk_24_HE__,
+        )
 
     class Pylon5:
         _3_x_Mk_81_ = (5, WeaponsF8E._3_x_Mk_81_)
@@ -350,14 +389,32 @@ class F_8E_Crusader(PlaneType):
         _1_x_Mk_83 = (5, WeaponsF8E._1_x_Mk_83)
         _2_x_Mk_83_ = (5, WeaponsF8E._2_x_Mk_83_)
         _1_x_Mk_84 = (5, WeaponsF8E._1_x_Mk_84)
-        Mk_84_AIR__BSU_50____2000_lb_GP_Chute_Retarded_Bomb_HD = (5, Weapons.Mk_84_AIR__BSU_50____2000_lb_GP_Chute_Retarded_Bomb_HD)
-        Mk_77_mod_4_model__Mk_77_mod_1_simulation_ = (5, WeaponsF8E.Mk_77_mod_4_model__Mk_77_mod_1_simulation_)
-        LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (5, Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT)
-        LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (5, Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT)
+        Mk_84_AIR__BSU_50____2000_lb_GP_Chute_Retarded_Bomb_HD = (
+            5,
+            Weapons.Mk_84_AIR__BSU_50____2000_lb_GP_Chute_Retarded_Bomb_HD,
+        )
+        Mk_77_mod_4_model__Mk_77_mod_1_simulation_ = (
+            5,
+            WeaponsF8E.Mk_77_mod_4_model__Mk_77_mod_1_simulation_,
+        )
+        LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (
+            5,
+            Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT,
+        )
+        LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (
+            5,
+            Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT,
+        )
         _38_x_FFAR__DCS_Mk_5_HEAT_ = (5, WeaponsF8E._38_x_FFAR__DCS_Mk_5_HEAT_)
-        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = (5, Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE)
+        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = (
+            5,
+            Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE,
+        )
         _8_x_Zuni__DCS_Mk_24_HE_ = (5, WeaponsF8E._8_x_Zuni__DCS_Mk_24_HE_)
-        AGM_12B_Bullpup_MCLOS_ASM__LAU_34_ = (5, Weapons.AGM_12B_Bullpup_MCLOS_ASM__LAU_34_)
+        AGM_12B_Bullpup_MCLOS_ASM__LAU_34_ = (
+            5,
+            Weapons.AGM_12B_Bullpup_MCLOS_ASM__LAU_34_,
+        )
         AGM_45A_Shrike_ARM__LAU_34_ = (5, Weapons.AGM_45A_Shrike_ARM__LAU_34_)
         AGM_45B_Shrike_ARM__LAU_34_ = (5, Weapons.AGM_45B_Shrike_ARM__LAU_34_)
 
@@ -373,14 +430,32 @@ class F_8E_Crusader(PlaneType):
         _1_x_Mk_83 = (6, WeaponsF8E._1_x_Mk_83)
         _2_x_Mk_83_ = (6, WeaponsF8E._2_x_Mk_83_)
         _1_x_Mk_84 = (6, WeaponsF8E._1_x_Mk_84)
-        Mk_84_AIR__BSU_50____2000_lb_GP_Chute_Retarded_Bomb_HD = (6, Weapons.Mk_84_AIR__BSU_50____2000_lb_GP_Chute_Retarded_Bomb_HD)
-        Mk_77_mod_4_model__Mk_77_mod_1_simulation_ = (6, WeaponsF8E.Mk_77_mod_4_model__Mk_77_mod_1_simulation_)
-        LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (6, Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT)
-        LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (6, Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT)
+        Mk_84_AIR__BSU_50____2000_lb_GP_Chute_Retarded_Bomb_HD = (
+            6,
+            Weapons.Mk_84_AIR__BSU_50____2000_lb_GP_Chute_Retarded_Bomb_HD,
+        )
+        Mk_77_mod_4_model__Mk_77_mod_1_simulation_ = (
+            6,
+            WeaponsF8E.Mk_77_mod_4_model__Mk_77_mod_1_simulation_,
+        )
+        LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (
+            6,
+            Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT,
+        )
+        LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (
+            6,
+            Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT,
+        )
         _38_x_FFAR__DCS_Mk_5_HEAT_ = (6, WeaponsF8E._38_x_FFAR__DCS_Mk_5_HEAT_)
-        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = (6, Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE)
+        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = (
+            6,
+            Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE,
+        )
         _8_x_Zuni__DCS_Mk_24_HE_ = (6, WeaponsF8E._8_x_Zuni__DCS_Mk_24_HE_)
-        AGM_12B_Bullpup_MCLOS_ASM__LAU_34_ = (6, Weapons.AGM_12B_Bullpup_MCLOS_ASM__LAU_34_)
+        AGM_12B_Bullpup_MCLOS_ASM__LAU_34_ = (
+            6,
+            Weapons.AGM_12B_Bullpup_MCLOS_ASM__LAU_34_,
+        )
         AGM_45A_Shrike_ARM__LAU_34_ = (6, Weapons.AGM_45A_Shrike_ARM__LAU_34_)
         AGM_45B_Shrike_ARM__LAU_34_ = (6, Weapons.AGM_45B_Shrike_ARM__LAU_34_)
 
