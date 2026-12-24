@@ -5,6 +5,7 @@ description: Dassault Rafale BM multirole fighter, from the FR3D Rafale mod (v2.
 introduced: 2006
 manufacturer: Dassault
 origin: France
+max_range: 300
 price: 24
 role: Multirole Fighter
 variants:

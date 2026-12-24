@@ -5,6 +5,7 @@ description: EF2000 multirole fighter, from the EF2000 mod (v2.1).
 introduced: 2003
 manufacturer: Eurofighter
 origin: Europe
+max_range: 300
 price: 26
 role: Multirole Fighter
 variants:

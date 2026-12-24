@@ -1,6 +1,7 @@
 from typing import Any, Dict, List, Set
 
 from dcs import task
+from dcs.datalinks.datalink import DataLink
 from dcs.planes import PlaneType
 from dcs.unitpropertydescription import UnitPropertyDescription
 from dcs.weapons_data import Weapons
@@ -176,6 +177,12 @@ class Rafale_B(PlaneType):
     flare_charge_size = 1
     eplrs = True
     networked_datalink = True
+
+    @classmethod
+    def get_default_datalink(cls) -> DataLink:
+        # pydcs only knows stock aircraft. The Rafale mod is Hornet-based.
+        return DataLink.for_aircraft_id("FA-18C_hornet")
+
     category = "Interceptor"  # {78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}
     radio_frequency = 305
 
@@ -538,6 +545,12 @@ class Rafale_BM(PlaneType):
     flare_charge_size = 1
     eplrs = True
     networked_datalink = True
+
+    @classmethod
+    def get_default_datalink(cls) -> DataLink:
+        # pydcs only knows stock aircraft. The Rafale mod is Hornet-based.
+        return DataLink.for_aircraft_id("FA-18C_hornet")
+
     category = "Interceptor"  # {78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}
     radio_frequency = 305
 
@@ -900,6 +913,12 @@ class Rafale_C(PlaneType):
     flare_charge_size = 1
     eplrs = True
     networked_datalink = True
+
+    @classmethod
+    def get_default_datalink(cls) -> DataLink:
+        # pydcs only knows stock aircraft. The Rafale mod is Hornet-based.
+        return DataLink.for_aircraft_id("FA-18C_hornet")
+
     category = "Interceptor"  # {78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}
     radio_frequency = 305
 
@@ -1262,6 +1281,12 @@ class Rafale_M(PlaneType):
     flare_charge_size = 1
     eplrs = True
     networked_datalink = True
+
+    @classmethod
+    def get_default_datalink(cls) -> DataLink:
+        # pydcs only knows stock aircraft. The Rafale mod is Hornet-based.
+        return DataLink.for_aircraft_id("FA-18C_hornet")
+
     category = "Interceptor"  # {78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}
     radio_frequency = 305
 
