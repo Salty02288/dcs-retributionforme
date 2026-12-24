@@ -19,7 +19,5 @@ tasks:
   CAS: 660
   DEAD: 390
   OCA/Aircraft: 660
-  OCA/Runway: 360
   SEAD: 110
-  SEAD Escort: 110
   Strike: 360

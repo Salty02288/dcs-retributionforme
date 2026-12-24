@@ -29,8 +29,6 @@ tasks:
   BARCAP: 300
   TARCAP: 300
   Intercept: 300
-  Escort: 300
-  Fighter sweep: 300
   CAS: 200
   BAI: 200
   Strike: 100
