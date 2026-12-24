@@ -78,6 +78,8 @@ class ModSettings:
     a6a_intruder: bool = False
     a7e_corsair2: bool = False
     a7e_cii: bool = False
+    eurofighter_mod: bool = False
+    rafale_mod: bool = False
     f8e_crusader: bool = False
     ea6b_prowler: bool = False
     e7a_wedgetail: bool = False

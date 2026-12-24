@@ -326,6 +326,8 @@ def create_game(
             a6a_intruder=False,
             a7e_corsair2=False,
             a7e_cii=False,
+            eurofighter_mod=False,
+            rafale_mod=False,
             f8e_crusader=False,
             ea6b_prowler=False,
             e7a_wedgetail=False,

@@ -1,0 +1,24 @@
+class: Plane
+id: Rafale-BM
+carrier_capable: false
+description: Rafale BM multirole fighter (community mod).
+introduced: 2006
+manufacturer: Dassault
+origin: France
+price: 24
+role: Multirole Fighter
+variants:
+  Rafale BM: {}
+tasks:
+  BARCAP: 700
+  TARCAP: 700
+  Intercept: 700
+  Escort: 700
+  Fighter sweep: 700
+  CAS: 500
+  BAI: 500
+  OCA/Aircraft: 500
+  Strike: 500
+  DEAD: 500
+  OCA/Runway: 500
+  Anti-ship: 500

@@ -524,6 +524,13 @@ class Faction:
             self.remove_aircraft("Su-57")
         if not mod_settings.ov10a_bronco:
             self.remove_aircraft("Bronco-OV-10A")
+        if not mod_settings.eurofighter_mod:
+            self.remove_aircraft("Eurofighter")
+        if not mod_settings.rafale_mod:
+            self.remove_aircraft("Rafale-B")
+            self.remove_aircraft("Rafale-BM")
+            self.remove_aircraft("Rafale-C")
+            self.remove_aircraft("Rafale-M")
         if not mod_settings.a7e_cii:
             self.remove_aircraft("A-7E-Corsair-II")
         if not mod_settings.f8e_crusader:

@@ -3,6 +3,8 @@ from .a4ec import *
 from .a7e import *
 from .a7e_cii import *
 from .f8e import *
+from .eurofighter_mod import *
+from .rafale_mod import *
 from .a6a import *
 from .bandit_clouds import *
 from .e7a import *
