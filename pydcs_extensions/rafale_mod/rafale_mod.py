@@ -176,7 +176,7 @@ class Rafale_B(PlaneType):
     flare_charge_size = 1
     eplrs = True
     networked_datalink = True
-    category = "Interceptor"  #{78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}
+    category = "Interceptor"  # {78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}
     radio_frequency = 305
 
     panel_radio = {
@@ -201,7 +201,7 @@ class Rafale_B(PlaneType):
                 7: 270,
                 14: 260,
                 19: 253,
-                15: 263
+                15: 263,
             },
         },
         2: {
@@ -225,7 +225,7 @@ class Rafale_B(PlaneType):
                 7: 270,
                 14: 260,
                 19: 253,
-                15: 263
+                15: 263,
             },
         },
     }
@@ -366,13 +366,31 @@ class Rafale_B(PlaneType):
         Mica_IR = (1, WeaponsRafale.Mica_IR)
 
     class Pylon2:
-        AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb = (2, WeaponsRafale.AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb)
-        AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb = (2, WeaponsRafale.AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb)
-        GBU_16___1000lb_Laser_Guided_Bomb = (2, Weapons.GBU_16___1000lb_Laser_Guided_Bomb)
-        AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD = (2, WeaponsRafale.AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD)
-        AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD = (2, WeaponsRafale.AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD)
+        AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb = (
+            2,
+            WeaponsRafale.AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb,
+        )
+        AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb = (
+            2,
+            WeaponsRafale.AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb,
+        )
+        GBU_16___1000lb_Laser_Guided_Bomb = (
+            2,
+            Weapons.GBU_16___1000lb_Laser_Guided_Bomb,
+        )
+        AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD = (
+            2,
+            WeaponsRafale.AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD,
+        )
+        AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD = (
+            2,
+            WeaponsRafale.AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD,
+        )
         Mk_84___2000lb_GP_Bomb_LD = (2, Weapons.Mk_84___2000lb_GP_Bomb_LD)
-        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (2, Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb)
+        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (
+            2,
+            Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb,
+        )
         Meteor = (2, WeaponsRafale.Meteor)
         Meteor__Mica_EM = (2, WeaponsRafale.Meteor__Mica_EM)
         Meteor__Mica_IR = (2, WeaponsRafale.Meteor__Mica_IR)
@@ -381,7 +399,10 @@ class Rafale_B(PlaneType):
         Mica_IR = (2, WeaponsRafale.Mica_IR)
         LAU_115_LAU_127_AIM_9L = (2, Weapons.LAU_115_LAU_127_AIM_9L)
         Mica_EM__IR = (2, WeaponsRafale.Mica_EM__IR)
-        AT730_with_2_x_SBU_38_Hammer_250kg = (2, WeaponsRafale.AT730_with_2_x_SBU_38_Hammer_250kg)
+        AT730_with_2_x_SBU_38_Hammer_250kg = (
+            2,
+            WeaponsRafale.AT730_with_2_x_SBU_38_Hammer_250kg,
+        )
         LAU_117_AGM_65F = (2, Weapons.LAU_117_AGM_65F)
         SBU_56_Hammer_1000kg_Laser_ = (2, WeaponsRafale.SBU_56_Hammer_1000kg_Laser_)
         SBU_56_Hammer_1000kg = (2, WeaponsRafale.SBU_56_Hammer_1000kg)
@@ -392,7 +413,10 @@ class Rafale_B(PlaneType):
         RPL751_sous_Aile = (3, WeaponsRafale.RPL751_sous_Aile)
         SBU_38_Hammer_250kg = (3, WeaponsRafale.SBU_38_Hammer_250kg)
         Mica_EM_x2__ = (3, WeaponsRafale.Mica_EM_x2__)
-        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (3, Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb)
+        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (
+            3,
+            Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb,
+        )
         ASMP_A = (3, WeaponsRafale.ASMP_A)
 
     class Pylon4:
@@ -407,7 +431,10 @@ class Rafale_B(PlaneType):
         RPL711_sous_Aile = (5, WeaponsRafale.RPL711_sous_Aile)
         RPL751_sous_Aile = (5, WeaponsRafale.RPL751_sous_Aile)
         Mk_84___2000lb_GP_Bomb_LD = (5, Weapons.Mk_84___2000lb_GP_Bomb_LD)
-        AN_AAQ_28_LITENING___Targeting_Pod = (5, WeaponsRafale.AN_AAQ_28_LITENING___Targeting_Pod_RAF)
+        AN_AAQ_28_LITENING___Targeting_Pod = (
+            5,
+            WeaponsRafale.AN_AAQ_28_LITENING___Targeting_Pod_RAF,
+        )
 
     class Pylon6:
         Meteor = (6, WeaponsRafale.Meteor)
@@ -419,20 +446,41 @@ class Rafale_B(PlaneType):
         SBU_38_Hammer_250kg = (7, WeaponsRafale.SBU_38_Hammer_250kg)
 
     class Pylon8:
-        AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb = (8, WeaponsRafale.AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb)
-        AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb = (8, WeaponsRafale.AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb)
-        GBU_16___1000lb_Laser_Guided_Bomb = (8, Weapons.GBU_16___1000lb_Laser_Guided_Bomb)
-        AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD = (8, WeaponsRafale.AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD)
-        AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD = (8, WeaponsRafale.AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD)
+        AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb = (
+            8,
+            WeaponsRafale.AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb,
+        )
+        AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb = (
+            8,
+            WeaponsRafale.AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb,
+        )
+        GBU_16___1000lb_Laser_Guided_Bomb = (
+            8,
+            Weapons.GBU_16___1000lb_Laser_Guided_Bomb,
+        )
+        AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD = (
+            8,
+            WeaponsRafale.AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD,
+        )
+        AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD = (
+            8,
+            WeaponsRafale.AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD,
+        )
         Mk_84___2000lb_GP_Bomb_LD = (8, Weapons.Mk_84___2000lb_GP_Bomb_LD)
-        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (8, Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb)
+        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (
+            8,
+            Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb,
+        )
         Meteor = (8, WeaponsRafale.Meteor)
         Meteor__Mica_EM_ = (8, WeaponsRafale.Meteor__Mica_EM_)
         Mica_EM_ = (8, WeaponsRafale.Mica_EM_)
         Mica_EM_x2_ = (8, WeaponsRafale.Mica_EM_x2_)
         Mica_IR = (8, WeaponsRafale.Mica_IR)
         LAU_115_LAU_127_AIM_9L_R = (8, Weapons.LAU_115_LAU_127_AIM_9L_R)
-        AT730_with_2_x_SBU_38_Hammer_250kg = (8, WeaponsRafale.AT730_with_2_x_SBU_38_Hammer_250kg)
+        AT730_with_2_x_SBU_38_Hammer_250kg = (
+            8,
+            WeaponsRafale.AT730_with_2_x_SBU_38_Hammer_250kg,
+        )
         LAU_117_AGM_65F = (8, Weapons.LAU_117_AGM_65F)
         SBU_56_Hammer_1000kg_Laser_ = (8, WeaponsRafale.SBU_56_Hammer_1000kg_Laser_)
         SBU_56_Hammer_1000kg = (8, WeaponsRafale.SBU_56_Hammer_1000kg)
@@ -457,7 +505,20 @@ class Rafale_B(PlaneType):
 
     pylons: Set[int] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
 
-    tasks = [task.CAP, task.Escort, task.FighterSweep, task.Intercept, task.PinpointStrike, task.CAS, task.GroundAttack, task.RunwayAttack, task.SEAD, task.AFAC, task.AntishipStrike, task.Reconnaissance]
+    tasks = [
+        task.CAP,
+        task.Escort,
+        task.FighterSweep,
+        task.Intercept,
+        task.PinpointStrike,
+        task.CAS,
+        task.GroundAttack,
+        task.RunwayAttack,
+        task.SEAD,
+        task.AFAC,
+        task.AntishipStrike,
+        task.Reconnaissance,
+    ]
     task_default = task.CAP
 
 
@@ -477,7 +538,7 @@ class Rafale_BM(PlaneType):
     flare_charge_size = 1
     eplrs = True
     networked_datalink = True
-    category = "Interceptor"  #{78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}
+    category = "Interceptor"  # {78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}
     radio_frequency = 305
 
     panel_radio = {
@@ -502,7 +563,7 @@ class Rafale_BM(PlaneType):
                 7: 270,
                 14: 260,
                 19: 253,
-                15: 263
+                15: 263,
             },
         },
         2: {
@@ -526,7 +587,7 @@ class Rafale_BM(PlaneType):
                 7: 270,
                 14: 260,
                 19: 253,
-                15: 263
+                15: 263,
             },
         },
     }
@@ -667,13 +728,31 @@ class Rafale_BM(PlaneType):
         Mica_IR = (1, WeaponsRafale.Mica_IR)
 
     class Pylon2:
-        AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb = (2, WeaponsRafale.AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb)
-        AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb = (2, WeaponsRafale.AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb)
-        GBU_16___1000lb_Laser_Guided_Bomb = (2, Weapons.GBU_16___1000lb_Laser_Guided_Bomb)
-        AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD = (2, WeaponsRafale.AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD)
-        AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD = (2, WeaponsRafale.AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD)
+        AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb = (
+            2,
+            WeaponsRafale.AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb,
+        )
+        AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb = (
+            2,
+            WeaponsRafale.AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb,
+        )
+        GBU_16___1000lb_Laser_Guided_Bomb = (
+            2,
+            Weapons.GBU_16___1000lb_Laser_Guided_Bomb,
+        )
+        AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD = (
+            2,
+            WeaponsRafale.AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD,
+        )
+        AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD = (
+            2,
+            WeaponsRafale.AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD,
+        )
         Mk_84___2000lb_GP_Bomb_LD = (2, Weapons.Mk_84___2000lb_GP_Bomb_LD)
-        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (2, Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb)
+        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (
+            2,
+            Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb,
+        )
         Meteor = (2, WeaponsRafale.Meteor)
         Meteor__Mica_EM = (2, WeaponsRafale.Meteor__Mica_EM)
         Meteor__Mica_IR = (2, WeaponsRafale.Meteor__Mica_IR)
@@ -682,7 +761,10 @@ class Rafale_BM(PlaneType):
         Mica_IR = (2, WeaponsRafale.Mica_IR)
         LAU_115_LAU_127_AIM_9L = (2, Weapons.LAU_115_LAU_127_AIM_9L)
         Mica_EM__IR = (2, WeaponsRafale.Mica_EM__IR)
-        AT730_with_2_x_SBU_38_Hammer_250kg = (2, WeaponsRafale.AT730_with_2_x_SBU_38_Hammer_250kg)
+        AT730_with_2_x_SBU_38_Hammer_250kg = (
+            2,
+            WeaponsRafale.AT730_with_2_x_SBU_38_Hammer_250kg,
+        )
         LAU_117_AGM_65F = (2, Weapons.LAU_117_AGM_65F)
         SBU_56_Hammer_1000kg_Laser_ = (2, WeaponsRafale.SBU_56_Hammer_1000kg_Laser_)
         SBU_56_Hammer_1000kg = (2, WeaponsRafale.SBU_56_Hammer_1000kg)
@@ -692,7 +774,10 @@ class Rafale_BM(PlaneType):
         RPL751_sous_Aile = (3, WeaponsRafale.RPL751_sous_Aile)
         SBU_38_Hammer_250kg = (3, WeaponsRafale.SBU_38_Hammer_250kg)
         Mica_EM_ventral = (3, WeaponsRafale.Mica_EM_ventral)
-        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (3, Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb)
+        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (
+            3,
+            Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb,
+        )
         Exocet = (3, WeaponsRafale.Exocet)
         ASMP_A = (3, WeaponsRafale.ASMP_A)
         Scalp = (3, WeaponsRafale.Scalp)
@@ -709,7 +794,10 @@ class Rafale_BM(PlaneType):
         RPL711_sous_Aile = (5, WeaponsRafale.RPL711_sous_Aile)
         RPL751_sous_Aile = (5, WeaponsRafale.RPL751_sous_Aile)
         Mk_84___2000lb_GP_Bomb_LD = (5, Weapons.Mk_84___2000lb_GP_Bomb_LD)
-        AN_AAQ_28_LITENING___Targeting_Pod = (5, WeaponsRafale.AN_AAQ_28_LITENING___Targeting_Pod_RAF)
+        AN_AAQ_28_LITENING___Targeting_Pod = (
+            5,
+            WeaponsRafale.AN_AAQ_28_LITENING___Targeting_Pod_RAF,
+        )
 
     class Pylon6:
         Meteor = (6, WeaponsRafale.Meteor)
@@ -721,20 +809,41 @@ class Rafale_BM(PlaneType):
         SBU_38_Hammer_250kg = (7, WeaponsRafale.SBU_38_Hammer_250kg)
 
     class Pylon8:
-        AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb = (8, WeaponsRafale.AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb)
-        AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb = (8, WeaponsRafale.AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb)
-        GBU_16___1000lb_Laser_Guided_Bomb = (8, Weapons.GBU_16___1000lb_Laser_Guided_Bomb)
-        AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD = (8, WeaponsRafale.AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD)
-        AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD = (8, WeaponsRafale.AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD)
+        AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb = (
+            8,
+            WeaponsRafale.AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb,
+        )
+        AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb = (
+            8,
+            WeaponsRafale.AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb,
+        )
+        GBU_16___1000lb_Laser_Guided_Bomb = (
+            8,
+            Weapons.GBU_16___1000lb_Laser_Guided_Bomb,
+        )
+        AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD = (
+            8,
+            WeaponsRafale.AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD,
+        )
+        AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD = (
+            8,
+            WeaponsRafale.AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD,
+        )
         Mk_84___2000lb_GP_Bomb_LD = (8, Weapons.Mk_84___2000lb_GP_Bomb_LD)
-        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (8, Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb)
+        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (
+            8,
+            Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb,
+        )
         Meteor = (8, WeaponsRafale.Meteor)
         Meteor__Mica_EM_ = (8, WeaponsRafale.Meteor__Mica_EM_)
         Mica_EM_ = (8, WeaponsRafale.Mica_EM_)
         Mica_EM_x2_ = (8, WeaponsRafale.Mica_EM_x2_)
         Mica_IR = (8, WeaponsRafale.Mica_IR)
         LAU_115_LAU_127_AIM_9L_R = (8, Weapons.LAU_115_LAU_127_AIM_9L_R)
-        AT730_with_2_x_SBU_38_Hammer_250kg = (8, WeaponsRafale.AT730_with_2_x_SBU_38_Hammer_250kg)
+        AT730_with_2_x_SBU_38_Hammer_250kg = (
+            8,
+            WeaponsRafale.AT730_with_2_x_SBU_38_Hammer_250kg,
+        )
         LAU_117_AGM_65F = (8, Weapons.LAU_117_AGM_65F)
         SBU_56_Hammer_1000kg_Laser_ = (8, WeaponsRafale.SBU_56_Hammer_1000kg_Laser_)
         SBU_56_Hammer_1000kg = (8, WeaponsRafale.SBU_56_Hammer_1000kg)
@@ -758,7 +867,20 @@ class Rafale_BM(PlaneType):
 
     pylons: Set[int] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
 
-    tasks = [task.CAP, task.Escort, task.FighterSweep, task.Intercept, task.PinpointStrike, task.CAS, task.GroundAttack, task.RunwayAttack, task.SEAD, task.AFAC, task.AntishipStrike, task.Reconnaissance]
+    tasks = [
+        task.CAP,
+        task.Escort,
+        task.FighterSweep,
+        task.Intercept,
+        task.PinpointStrike,
+        task.CAS,
+        task.GroundAttack,
+        task.RunwayAttack,
+        task.SEAD,
+        task.AFAC,
+        task.AntishipStrike,
+        task.Reconnaissance,
+    ]
     task_default = task.CAP
 
 
@@ -778,7 +900,7 @@ class Rafale_C(PlaneType):
     flare_charge_size = 1
     eplrs = True
     networked_datalink = True
-    category = "Interceptor"  #{78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}
+    category = "Interceptor"  # {78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}
     radio_frequency = 305
 
     panel_radio = {
@@ -803,7 +925,7 @@ class Rafale_C(PlaneType):
                 7: 270,
                 14: 260,
                 19: 253,
-                15: 263
+                15: 263,
             },
         },
         2: {
@@ -827,7 +949,7 @@ class Rafale_C(PlaneType):
                 7: 270,
                 14: 260,
                 19: 253,
-                15: 263
+                15: 263,
             },
         },
     }
@@ -968,13 +1090,31 @@ class Rafale_C(PlaneType):
         Mica_IR = (1, WeaponsRafale.Mica_IR)
 
     class Pylon2:
-        AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb = (2, WeaponsRafale.AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb)
-        AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb = (2, WeaponsRafale.AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb)
-        GBU_16___1000lb_Laser_Guided_Bomb = (2, Weapons.GBU_16___1000lb_Laser_Guided_Bomb)
-        AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD = (2, WeaponsRafale.AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD)
-        AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD = (2, WeaponsRafale.AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD)
+        AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb = (
+            2,
+            WeaponsRafale.AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb,
+        )
+        AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb = (
+            2,
+            WeaponsRafale.AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb,
+        )
+        GBU_16___1000lb_Laser_Guided_Bomb = (
+            2,
+            Weapons.GBU_16___1000lb_Laser_Guided_Bomb,
+        )
+        AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD = (
+            2,
+            WeaponsRafale.AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD,
+        )
+        AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD = (
+            2,
+            WeaponsRafale.AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD,
+        )
         Mk_84___2000lb_GP_Bomb_LD = (2, Weapons.Mk_84___2000lb_GP_Bomb_LD)
-        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (2, Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb)
+        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (
+            2,
+            Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb,
+        )
         Meteor = (2, WeaponsRafale.Meteor)
         Meteor__Mica_EM = (2, WeaponsRafale.Meteor__Mica_EM)
         Meteor__Mica_IR = (2, WeaponsRafale.Meteor__Mica_IR)
@@ -983,7 +1123,10 @@ class Rafale_C(PlaneType):
         Mica_IR = (2, WeaponsRafale.Mica_IR)
         LAU_115_LAU_127_AIM_9L = (2, Weapons.LAU_115_LAU_127_AIM_9L)
         Mica_EM__IR = (2, WeaponsRafale.Mica_EM__IR)
-        AT730_with_2_x_SBU_38_Hammer_250kg = (2, WeaponsRafale.AT730_with_2_x_SBU_38_Hammer_250kg)
+        AT730_with_2_x_SBU_38_Hammer_250kg = (
+            2,
+            WeaponsRafale.AT730_with_2_x_SBU_38_Hammer_250kg,
+        )
         LAU_117_AGM_65F = (2, Weapons.LAU_117_AGM_65F)
         SBU_56_Hammer_1000kg_Laser_ = (2, WeaponsRafale.SBU_56_Hammer_1000kg_Laser_)
         SBU_56_Hammer_1000kg = (2, WeaponsRafale.SBU_56_Hammer_1000kg)
@@ -994,7 +1137,10 @@ class Rafale_C(PlaneType):
         RPL751_sous_Aile = (3, WeaponsRafale.RPL751_sous_Aile)
         SBU_38_Hammer_250kg = (3, WeaponsRafale.SBU_38_Hammer_250kg)
         Mica_EM_x2__ = (3, WeaponsRafale.Mica_EM_x2__)
-        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (3, Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb)
+        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (
+            3,
+            Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb,
+        )
         ASMP_A = (3, WeaponsRafale.ASMP_A)
 
     class Pylon4:
@@ -1009,7 +1155,10 @@ class Rafale_C(PlaneType):
         RPL711_sous_Aile = (5, WeaponsRafale.RPL711_sous_Aile)
         RPL751_sous_Aile = (5, WeaponsRafale.RPL751_sous_Aile)
         Mk_84___2000lb_GP_Bomb_LD = (5, Weapons.Mk_84___2000lb_GP_Bomb_LD)
-        AN_AAQ_28_LITENING___Targeting_Pod = (5, WeaponsRafale.AN_AAQ_28_LITENING___Targeting_Pod_RAF)
+        AN_AAQ_28_LITENING___Targeting_Pod = (
+            5,
+            WeaponsRafale.AN_AAQ_28_LITENING___Targeting_Pod_RAF,
+        )
 
     class Pylon6:
         Meteor = (6, WeaponsRafale.Meteor)
@@ -1021,20 +1170,41 @@ class Rafale_C(PlaneType):
         SBU_38_Hammer_250kg = (7, WeaponsRafale.SBU_38_Hammer_250kg)
 
     class Pylon8:
-        AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb = (8, WeaponsRafale.AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb)
-        AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb = (8, WeaponsRafale.AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb)
-        GBU_16___1000lb_Laser_Guided_Bomb = (8, Weapons.GBU_16___1000lb_Laser_Guided_Bomb)
-        AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD = (8, WeaponsRafale.AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD)
-        AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD = (8, WeaponsRafale.AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD)
+        AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb = (
+            8,
+            WeaponsRafale.AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb,
+        )
+        AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb = (
+            8,
+            WeaponsRafale.AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb,
+        )
+        GBU_16___1000lb_Laser_Guided_Bomb = (
+            8,
+            Weapons.GBU_16___1000lb_Laser_Guided_Bomb,
+        )
+        AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD = (
+            8,
+            WeaponsRafale.AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD,
+        )
+        AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD = (
+            8,
+            WeaponsRafale.AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD,
+        )
         Mk_84___2000lb_GP_Bomb_LD = (8, Weapons.Mk_84___2000lb_GP_Bomb_LD)
-        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (8, Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb)
+        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (
+            8,
+            Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb,
+        )
         Meteor = (8, WeaponsRafale.Meteor)
         Meteor__Mica_EM_ = (8, WeaponsRafale.Meteor__Mica_EM_)
         Mica_EM_ = (8, WeaponsRafale.Mica_EM_)
         Mica_EM_x2_ = (8, WeaponsRafale.Mica_EM_x2_)
         Mica_IR = (8, WeaponsRafale.Mica_IR)
         LAU_115_LAU_127_AIM_9L_R = (8, Weapons.LAU_115_LAU_127_AIM_9L_R)
-        AT730_with_2_x_SBU_38_Hammer_250kg = (8, WeaponsRafale.AT730_with_2_x_SBU_38_Hammer_250kg)
+        AT730_with_2_x_SBU_38_Hammer_250kg = (
+            8,
+            WeaponsRafale.AT730_with_2_x_SBU_38_Hammer_250kg,
+        )
         LAU_117_AGM_65F = (8, Weapons.LAU_117_AGM_65F)
         SBU_56_Hammer_1000kg_Laser_ = (8, WeaponsRafale.SBU_56_Hammer_1000kg_Laser_)
         SBU_56_Hammer_1000kg = (8, WeaponsRafale.SBU_56_Hammer_1000kg)
@@ -1059,7 +1229,20 @@ class Rafale_C(PlaneType):
 
     pylons: Set[int] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
 
-    tasks = [task.CAP, task.Escort, task.FighterSweep, task.Intercept, task.PinpointStrike, task.CAS, task.GroundAttack, task.RunwayAttack, task.SEAD, task.AFAC, task.AntishipStrike, task.Reconnaissance]
+    tasks = [
+        task.CAP,
+        task.Escort,
+        task.FighterSweep,
+        task.Intercept,
+        task.PinpointStrike,
+        task.CAS,
+        task.GroundAttack,
+        task.RunwayAttack,
+        task.SEAD,
+        task.AFAC,
+        task.AntishipStrike,
+        task.Reconnaissance,
+    ]
     task_default = task.CAP
 
 
@@ -1079,7 +1262,7 @@ class Rafale_M(PlaneType):
     flare_charge_size = 1
     eplrs = True
     networked_datalink = True
-    category = "Interceptor"  #{78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}
+    category = "Interceptor"  # {78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}
     radio_frequency = 305
 
     panel_radio = {
@@ -1104,7 +1287,7 @@ class Rafale_M(PlaneType):
                 7: 270,
                 14: 260,
                 19: 253,
-                15: 263
+                15: 263,
             },
         },
         2: {
@@ -1128,7 +1311,7 @@ class Rafale_M(PlaneType):
                 7: 270,
                 14: 260,
                 19: 253,
-                15: 263
+                15: 263,
             },
         },
     }
@@ -1269,13 +1452,31 @@ class Rafale_M(PlaneType):
         Mica_IR = (1, WeaponsRafale.Mica_IR)
 
     class Pylon2:
-        AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb = (2, WeaponsRafale.AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb)
-        AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb = (2, WeaponsRafale.AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb)
-        GBU_16___1000lb_Laser_Guided_Bomb = (2, Weapons.GBU_16___1000lb_Laser_Guided_Bomb)
-        AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD = (2, WeaponsRafale.AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD)
-        AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD = (2, WeaponsRafale.AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD)
+        AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb = (
+            2,
+            WeaponsRafale.AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb,
+        )
+        AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb = (
+            2,
+            WeaponsRafale.AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb,
+        )
+        GBU_16___1000lb_Laser_Guided_Bomb = (
+            2,
+            Weapons.GBU_16___1000lb_Laser_Guided_Bomb,
+        )
+        AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD = (
+            2,
+            WeaponsRafale.AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD,
+        )
+        AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD = (
+            2,
+            WeaponsRafale.AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD,
+        )
         Mk_84___2000lb_GP_Bomb_LD = (2, Weapons.Mk_84___2000lb_GP_Bomb_LD)
-        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (2, Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb)
+        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (
+            2,
+            Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb,
+        )
         Meteor = (2, WeaponsRafale.Meteor)
         Meteor__Mica_EM = (2, WeaponsRafale.Meteor__Mica_EM)
         Meteor__Mica_IR = (2, WeaponsRafale.Meteor__Mica_IR)
@@ -1284,7 +1485,10 @@ class Rafale_M(PlaneType):
         Mica_IR = (2, WeaponsRafale.Mica_IR)
         LAU_115_LAU_127_AIM_9L = (2, Weapons.LAU_115_LAU_127_AIM_9L)
         Mica_EM__IR = (2, WeaponsRafale.Mica_EM__IR)
-        AT730_with_2_x_SBU_38_Hammer_250kg = (2, WeaponsRafale.AT730_with_2_x_SBU_38_Hammer_250kg)
+        AT730_with_2_x_SBU_38_Hammer_250kg = (
+            2,
+            WeaponsRafale.AT730_with_2_x_SBU_38_Hammer_250kg,
+        )
         LAU_117_AGM_65F = (2, Weapons.LAU_117_AGM_65F)
         SBU_56_Hammer_1000kg_Laser_ = (2, WeaponsRafale.SBU_56_Hammer_1000kg_Laser_)
         SBU_56_Hammer_1000kg = (2, WeaponsRafale.SBU_56_Hammer_1000kg)
@@ -1294,7 +1498,10 @@ class Rafale_M(PlaneType):
         RPL751_sous_Aile = (3, WeaponsRafale.RPL751_sous_Aile)
         SBU_38_Hammer_250kg = (3, WeaponsRafale.SBU_38_Hammer_250kg)
         Mica_EM_ventral = (3, WeaponsRafale.Mica_EM_ventral)
-        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (3, Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb)
+        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (
+            3,
+            Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb,
+        )
         Exocet = (3, WeaponsRafale.Exocet)
         ASMP_A = (3, WeaponsRafale.ASMP_A)
         Scalp = (3, WeaponsRafale.Scalp)
@@ -1311,7 +1518,10 @@ class Rafale_M(PlaneType):
         RPL711_sous_Aile = (5, WeaponsRafale.RPL711_sous_Aile)
         RPL751_sous_Aile = (5, WeaponsRafale.RPL751_sous_Aile)
         Mk_84___2000lb_GP_Bomb_LD = (5, Weapons.Mk_84___2000lb_GP_Bomb_LD)
-        AN_AAQ_28_LITENING___Targeting_Pod = (5, WeaponsRafale.AN_AAQ_28_LITENING___Targeting_Pod_RAF)
+        AN_AAQ_28_LITENING___Targeting_Pod = (
+            5,
+            WeaponsRafale.AN_AAQ_28_LITENING___Targeting_Pod_RAF,
+        )
 
     class Pylon6:
         Meteor = (6, WeaponsRafale.Meteor)
@@ -1323,20 +1533,41 @@ class Rafale_M(PlaneType):
         SBU_38_Hammer_250kg = (7, WeaponsRafale.SBU_38_Hammer_250kg)
 
     class Pylon8:
-        AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb = (8, WeaponsRafale.AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb)
-        AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb = (8, WeaponsRafale.AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb)
-        GBU_16___1000lb_Laser_Guided_Bomb = (8, Weapons.GBU_16___1000lb_Laser_Guided_Bomb)
-        AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD = (8, WeaponsRafale.AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD)
-        AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD = (8, WeaponsRafale.AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD)
+        AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb = (
+            8,
+            WeaponsRafale.AT730_avec_2x_GBU_16___1000lb_Laser_Guided_Bomb,
+        )
+        AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb = (
+            8,
+            WeaponsRafale.AT730_avec_2x_GBU_12___500lb_Laser_Guided_Bomb,
+        )
+        GBU_16___1000lb_Laser_Guided_Bomb = (
+            8,
+            Weapons.GBU_16___1000lb_Laser_Guided_Bomb,
+        )
+        AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD = (
+            8,
+            WeaponsRafale.AT730_avec_2x_Mk_82___500lb_GP_Bomb_LD,
+        )
+        AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD = (
+            8,
+            WeaponsRafale.AT730_avec_2x_Mk_83___1000lb_GP_Bomb_LD,
+        )
         Mk_84___2000lb_GP_Bomb_LD = (8, Weapons.Mk_84___2000lb_GP_Bomb_LD)
-        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (8, Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb)
+        GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb = (
+            8,
+            Weapons.GBU_24B_B_Paveway_III___2000lb_Laser_Guided_Bomb,
+        )
         Meteor = (8, WeaponsRafale.Meteor)
         Meteor__Mica_EM_ = (8, WeaponsRafale.Meteor__Mica_EM_)
         Mica_EM_ = (8, WeaponsRafale.Mica_EM_)
         Mica_EM_x2_ = (8, WeaponsRafale.Mica_EM_x2_)
         Mica_IR = (8, WeaponsRafale.Mica_IR)
         LAU_115_LAU_127_AIM_9L_R = (8, Weapons.LAU_115_LAU_127_AIM_9L_R)
-        AT730_with_2_x_SBU_38_Hammer_250kg = (8, WeaponsRafale.AT730_with_2_x_SBU_38_Hammer_250kg)
+        AT730_with_2_x_SBU_38_Hammer_250kg = (
+            8,
+            WeaponsRafale.AT730_with_2_x_SBU_38_Hammer_250kg,
+        )
         LAU_117_AGM_65F = (8, Weapons.LAU_117_AGM_65F)
         SBU_56_Hammer_1000kg_Laser_ = (8, WeaponsRafale.SBU_56_Hammer_1000kg_Laser_)
         SBU_56_Hammer_1000kg = (8, WeaponsRafale.SBU_56_Hammer_1000kg)
@@ -1360,5 +1591,18 @@ class Rafale_M(PlaneType):
 
     pylons: Set[int] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
 
-    tasks = [task.CAP, task.Escort, task.FighterSweep, task.Intercept, task.PinpointStrike, task.CAS, task.GroundAttack, task.RunwayAttack, task.SEAD, task.AFAC, task.AntishipStrike, task.Reconnaissance]
+    tasks = [
+        task.CAP,
+        task.Escort,
+        task.FighterSweep,
+        task.Intercept,
+        task.PinpointStrike,
+        task.CAS,
+        task.GroundAttack,
+        task.RunwayAttack,
+        task.SEAD,
+        task.AFAC,
+        task.AntishipStrike,
+        task.Reconnaissance,
+    ]
     task_default = task.CAP
