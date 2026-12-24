@@ -92,6 +92,10 @@ class GeneratorOptions(QtWidgets.QWizardPage):
         self.registerField("a4_skyhawk", self.a4_skyhawk)
         self.a6a_intruder = QtWidgets.QCheckBox()
         self.registerField("a6a_intruder", self.a6a_intruder)
+        self.a7e_cii = QtWidgets.QCheckBox()
+        self.registerField("a7e_cii", self.a7e_cii)
+        self.f8e_crusader = QtWidgets.QCheckBox()
+        self.registerField("f8e_crusader", self.f8e_crusader)
         self.a7e_corsair2 = QtWidgets.QCheckBox()
         self.registerField("a7e_corsair2", self.a7e_corsair2)
         self.ea6b_prowler = QtWidgets.QCheckBox()
@@ -203,6 +207,8 @@ class GeneratorOptions(QtWidgets.QWizardPage):
             ("A-4E Skyhawk (v2.3.0)", self.a4_skyhawk),
             ("A-6A Intruder (v2.7.5.01)", self.a6a_intruder),
             ("A-7E Corsair II", self.a7e_corsair2),
+            ("A-7E Corsair II (A-7E-Corsair-II mod)", self.a7e_cii),
+            ("F-8E Crusader (F-8E-Crusader mod)", self.f8e_crusader),
             ("C-130J-30 Super Hercules (v6.8.2)", self.hercules),
             ("Cold War Assets mod (v1.2)", self.coldwarassets),
             (
@@ -315,6 +321,8 @@ class GeneratorOptions(QtWidgets.QWizardPage):
         self.a4_skyhawk.setChecked(s.get("a4_skyhawk", False))
         self.a6a_intruder.setChecked(s.get("a6a_intruder", False))
         self.a7e_corsair2.setChecked(s.get("a7e_corsair2", False))
+        self.a7e_cii.setChecked(s.get("a7e_cii", False))
+        self.f8e_crusader.setChecked(s.get("f8e_crusader", False))
         self.ea6b_prowler.setChecked(s.get("ea6b_prowler", False))
         self.e7a_wedgetail.setChecked(s.get("e7a_wedgetail", False))
         self.hercules.setChecked(s.get("hercules", False))

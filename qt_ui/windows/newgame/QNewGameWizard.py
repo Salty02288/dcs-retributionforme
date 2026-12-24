@@ -90,6 +90,8 @@ class NewGameWizard(QtWidgets.QWizard):
             a4_skyhawk=self.field("a4_skyhawk"),
             a6a_intruder=self.field("a6a_intruder"),
             a7e_corsair2=self.field("a7e_corsair2"),
+            a7e_cii=self.field("a7e_cii"),
+            f8e_crusader=self.field("f8e_crusader"),
             ea6b_prowler=self.field("ea6b_prowler"),
             e7a_wedgetail=self.field("e7a_wedgetail"),
             f4bc_phantom=self.field("f4bc_phantom"),
