@@ -3,9 +3,12 @@ from typing import Any, Dict, Set
 from dcs import task
 from dcs.planes import PlaneType
 from dcs.unitpropertydescription import UnitPropertyDescription
-import sys; sys.path.insert(0,'r')
+import sys
+
+sys.path.insert(0, "r")
 from game import persistency
-persistency._dcs_saved_game_folder="/tmp/sg"
+
+persistency._dcs_saved_game_folder = "/tmp/sg"
 import pydcs_extensions
 from dcs.weapons_data import Weapons
 
@@ -83,7 +86,7 @@ class A_7E_Corsair_II(PlaneType):
     charge_total = 60
     chaff_charge_size = 1
     flare_charge_size = 1
-    category = "Interceptor"  #{78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}
+    category = "Interceptor"  # {78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}
 
     panel_radio = {
         1: {
@@ -107,7 +110,7 @@ class A_7E_Corsair_II(PlaneType):
                 17: 370,
                 18: 380,
                 19: 390,
-                20: 395
+                20: 395,
             },
         },
     }
@@ -333,18 +336,39 @@ class A_7E_Corsair_II(PlaneType):
         Mk_83___1000lb_GP_Bomb_LD = (1, Weapons.Mk_83___1000lb_GP_Bomb_LD)
         Mk_84___2000lb_GP_Bomb_LD = (1, Weapons.Mk_84___2000lb_GP_Bomb_LD)
         M117___750lb_GP_Bomb_LD = (1, Weapons.M117___750lb_GP_Bomb_LD)
-        Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets = (1, Weapons.Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets)
+        Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets = (
+            1,
+            Weapons.Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets,
+        )
         CBLS_200 = (1, Weapons.CBLS_200)
-        LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (1, Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT)
-        LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (1, Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT)
-        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = (1, Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE)
+        LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (
+            1,
+            Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT,
+        )
+        LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (
+            1,
+            Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT,
+        )
+        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = (
+            1,
+            Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE,
+        )
         AGM_45A_Shrike_ARM__LAU_34_ = (1, Weapons.AGM_45A_Shrike_ARM__LAU_34_)
-        AGM_12B_Bullpup_MCLOS_ASM__LAU_34_ = (1, Weapons.AGM_12B_Bullpup_MCLOS_ASM__LAU_34_)
-        AGM_62_Walleye_I___Guided_Weapon_Mk_1__TV_Guided_ = (1, Weapons.AGM_62_Walleye_I___Guided_Weapon_Mk_1__TV_Guided_)
+        AGM_12B_Bullpup_MCLOS_ASM__LAU_34_ = (
+            1,
+            Weapons.AGM_12B_Bullpup_MCLOS_ASM__LAU_34_,
+        )
+        AGM_62_Walleye_I___Guided_Weapon_Mk_1__TV_Guided_ = (
+            1,
+            Weapons.AGM_62_Walleye_I___Guided_Weapon_Mk_1__TV_Guided_,
+        )
         LAU_117_AGM_65A = (1, Weapons.LAU_117_AGM_65A)
         LAU_117_AGM_65B = (1, Weapons.LAU_117_AGM_65B)
         LAU_117_AGM_65F = (1, Weapons.LAU_117_AGM_65F)
-        AERO_1D_300_Gallons_Fuel_Tank_ = (1, WeaponsA7ECII.AERO_1D_300_Gallons_Fuel_Tank__CII)
+        AERO_1D_300_Gallons_Fuel_Tank_ = (
+            1,
+            WeaponsA7ECII.AERO_1D_300_Gallons_Fuel_Tank__CII,
+        )
         _3_x_Mk_81 = (1, WeaponsA7ECII._3_x_Mk_81)
         _6_x_Mk_81 = (1, WeaponsA7ECII._6_x_Mk_81)
         _3_x_Mk_82 = (1, WeaponsA7ECII._3_x_Mk_82)
@@ -360,11 +384,23 @@ class A_7E_Corsair_II(PlaneType):
         Mk_83___1000lb_GP_Bomb_LD = (2, Weapons.Mk_83___1000lb_GP_Bomb_LD)
         Mk_84___2000lb_GP_Bomb_LD = (2, Weapons.Mk_84___2000lb_GP_Bomb_LD)
         M117___750lb_GP_Bomb_LD = (2, Weapons.M117___750lb_GP_Bomb_LD)
-        Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets = (2, Weapons.Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets)
+        Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets = (
+            2,
+            Weapons.Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets,
+        )
         CBLS_200 = (2, Weapons.CBLS_200)
-        LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (2, Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT)
-        LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (2, Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT)
-        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = (2, Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE)
+        LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (
+            2,
+            Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT,
+        )
+        LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (
+            2,
+            Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT,
+        )
+        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = (
+            2,
+            Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE,
+        )
         LAU_117_AGM_65A = (2, Weapons.LAU_117_AGM_65A)
         LAU_117_AGM_65B = (2, Weapons.LAU_117_AGM_65B)
         LAU_117_AGM_65F = (2, Weapons.LAU_117_AGM_65F)
@@ -383,15 +419,30 @@ class A_7E_Corsair_II(PlaneType):
         Mk_83___1000lb_GP_Bomb_LD = (3, Weapons.Mk_83___1000lb_GP_Bomb_LD)
         Mk_84___2000lb_GP_Bomb_LD = (3, Weapons.Mk_84___2000lb_GP_Bomb_LD)
         M117___750lb_GP_Bomb_LD = (3, Weapons.M117___750lb_GP_Bomb_LD)
-        Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets = (3, Weapons.Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets)
+        Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets = (
+            3,
+            Weapons.Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets,
+        )
         CBLS_200 = (3, Weapons.CBLS_200)
-        LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (3, Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT)
-        LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (3, Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT)
-        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = (3, Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE)
+        LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (
+            3,
+            Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT,
+        )
+        LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (
+            3,
+            Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT,
+        )
+        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = (
+            3,
+            Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE,
+        )
         LAU_117_AGM_65A = (3, Weapons.LAU_117_AGM_65A)
         LAU_117_AGM_65B = (3, Weapons.LAU_117_AGM_65B)
         LAU_117_AGM_65F = (3, Weapons.LAU_117_AGM_65F)
-        AERO_1D_300_Gallons_Fuel_Tank_ = (3, WeaponsA7ECII.AERO_1D_300_Gallons_Fuel_Tank__CII)
+        AERO_1D_300_Gallons_Fuel_Tank_ = (
+            3,
+            WeaponsA7ECII.AERO_1D_300_Gallons_Fuel_Tank__CII,
+        )
         _3_x_Mk_81 = (3, WeaponsA7ECII._3_x_Mk_81)
         _3_x_Mk_82 = (3, WeaponsA7ECII._3_x_Mk_82)
         _3_x_Mk_82_Snakeye = (3, WeaponsA7ECII._3_x_Mk_82_Snakeye)
@@ -399,13 +450,25 @@ class A_7E_Corsair_II(PlaneType):
 
     class Pylon4:
         AIM_9B_Sidewinder_IR_AAM = (4, Weapons.AIM_9B_Sidewinder_IR_AAM)
-        AIM_9D__naval_model__AIM_9J_simulation_ = (4, WeaponsA7ECII.AIM_9D__naval_model__AIM_9J_simulation_)
-        AIM_9G__naval_model__AIM_9J_simulation_ = (4, WeaponsA7ECII.AIM_9G__naval_model__AIM_9J_simulation_)
+        AIM_9D__naval_model__AIM_9J_simulation_ = (
+            4,
+            WeaponsA7ECII.AIM_9D__naval_model__AIM_9J_simulation_,
+        )
+        AIM_9G__naval_model__AIM_9J_simulation_ = (
+            4,
+            WeaponsA7ECII.AIM_9G__naval_model__AIM_9J_simulation_,
+        )
 
     class Pylon5:
         AIM_9B_Sidewinder_IR_AAM = (5, Weapons.AIM_9B_Sidewinder_IR_AAM)
-        AIM_9D__naval_model__AIM_9J_simulation_ = (5, WeaponsA7ECII.AIM_9D__naval_model__AIM_9J_simulation_)
-        AIM_9G__naval_model__AIM_9J_simulation_ = (5, WeaponsA7ECII.AIM_9G__naval_model__AIM_9J_simulation_)
+        AIM_9D__naval_model__AIM_9J_simulation_ = (
+            5,
+            WeaponsA7ECII.AIM_9D__naval_model__AIM_9J_simulation_,
+        )
+        AIM_9G__naval_model__AIM_9J_simulation_ = (
+            5,
+            WeaponsA7ECII.AIM_9G__naval_model__AIM_9J_simulation_,
+        )
 
     class Pylon6:
         Mk_81___250lb_GP_Bomb_LD = (6, Weapons.Mk_81___250lb_GP_Bomb_LD)
@@ -414,15 +477,30 @@ class A_7E_Corsair_II(PlaneType):
         Mk_83___1000lb_GP_Bomb_LD = (6, Weapons.Mk_83___1000lb_GP_Bomb_LD)
         Mk_84___2000lb_GP_Bomb_LD = (6, Weapons.Mk_84___2000lb_GP_Bomb_LD)
         M117___750lb_GP_Bomb_LD = (6, Weapons.M117___750lb_GP_Bomb_LD)
-        Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets = (6, Weapons.Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets)
+        Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets = (
+            6,
+            Weapons.Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets,
+        )
         CBLS_200 = (6, Weapons.CBLS_200)
-        LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (6, Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT)
-        LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (6, Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT)
-        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = (6, Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE)
+        LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (
+            6,
+            Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT,
+        )
+        LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (
+            6,
+            Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT,
+        )
+        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = (
+            6,
+            Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE,
+        )
         LAU_117_AGM_65A = (6, Weapons.LAU_117_AGM_65A)
         LAU_117_AGM_65B = (6, Weapons.LAU_117_AGM_65B)
         LAU_117_AGM_65F = (6, Weapons.LAU_117_AGM_65F)
-        AERO_1D_300_Gallons_Fuel_Tank_ = (6, WeaponsA7ECII.AERO_1D_300_Gallons_Fuel_Tank__CII)
+        AERO_1D_300_Gallons_Fuel_Tank_ = (
+            6,
+            WeaponsA7ECII.AERO_1D_300_Gallons_Fuel_Tank__CII,
+        )
         _3_x_Mk_81 = (6, WeaponsA7ECII._3_x_Mk_81)
         _3_x_Mk_82 = (6, WeaponsA7ECII._3_x_Mk_82)
         _3_x_Mk_82_Snakeye = (6, WeaponsA7ECII._3_x_Mk_82_Snakeye)
@@ -435,11 +513,23 @@ class A_7E_Corsair_II(PlaneType):
         Mk_83___1000lb_GP_Bomb_LD = (7, Weapons.Mk_83___1000lb_GP_Bomb_LD)
         Mk_84___2000lb_GP_Bomb_LD = (7, Weapons.Mk_84___2000lb_GP_Bomb_LD)
         M117___750lb_GP_Bomb_LD = (7, Weapons.M117___750lb_GP_Bomb_LD)
-        Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets = (7, Weapons.Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets)
+        Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets = (
+            7,
+            Weapons.Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets,
+        )
         CBLS_200 = (7, Weapons.CBLS_200)
-        LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (7, Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT)
-        LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (7, Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT)
-        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = (7, Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE)
+        LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (
+            7,
+            Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT,
+        )
+        LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (
+            7,
+            Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT,
+        )
+        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = (
+            7,
+            Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE,
+        )
         LAU_117_AGM_65A = (7, Weapons.LAU_117_AGM_65A)
         LAU_117_AGM_65B = (7, Weapons.LAU_117_AGM_65B)
         LAU_117_AGM_65F = (7, Weapons.LAU_117_AGM_65F)
@@ -458,18 +548,39 @@ class A_7E_Corsair_II(PlaneType):
         Mk_83___1000lb_GP_Bomb_LD = (8, Weapons.Mk_83___1000lb_GP_Bomb_LD)
         Mk_84___2000lb_GP_Bomb_LD = (8, Weapons.Mk_84___2000lb_GP_Bomb_LD)
         M117___750lb_GP_Bomb_LD = (8, Weapons.M117___750lb_GP_Bomb_LD)
-        Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets = (8, Weapons.Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets)
+        Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets = (
+            8,
+            Weapons.Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets,
+        )
         CBLS_200 = (8, Weapons.CBLS_200)
-        LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (8, Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT)
-        LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (8, Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT)
-        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = (8, Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE)
+        LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (
+            8,
+            Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT,
+        )
+        LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT = (
+            8,
+            Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_5_HEAT,
+        )
+        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = (
+            8,
+            Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE,
+        )
         AGM_45A_Shrike_ARM__LAU_34_ = (8, Weapons.AGM_45A_Shrike_ARM__LAU_34_)
-        AGM_12B_Bullpup_MCLOS_ASM__LAU_34_ = (8, Weapons.AGM_12B_Bullpup_MCLOS_ASM__LAU_34_)
-        AGM_62_Walleye_I___Guided_Weapon_Mk_1__TV_Guided_ = (8, Weapons.AGM_62_Walleye_I___Guided_Weapon_Mk_1__TV_Guided_)
+        AGM_12B_Bullpup_MCLOS_ASM__LAU_34_ = (
+            8,
+            Weapons.AGM_12B_Bullpup_MCLOS_ASM__LAU_34_,
+        )
+        AGM_62_Walleye_I___Guided_Weapon_Mk_1__TV_Guided_ = (
+            8,
+            Weapons.AGM_62_Walleye_I___Guided_Weapon_Mk_1__TV_Guided_,
+        )
         LAU_117_AGM_65A = (8, Weapons.LAU_117_AGM_65A)
         LAU_117_AGM_65B = (8, Weapons.LAU_117_AGM_65B)
         LAU_117_AGM_65F = (8, Weapons.LAU_117_AGM_65F)
-        AERO_1D_300_Gallons_Fuel_Tank_ = (8, WeaponsA7ECII.AERO_1D_300_Gallons_Fuel_Tank__CII)
+        AERO_1D_300_Gallons_Fuel_Tank_ = (
+            8,
+            WeaponsA7ECII.AERO_1D_300_Gallons_Fuel_Tank__CII,
+        )
         _3_x_Mk_81 = (8, WeaponsA7ECII._3_x_Mk_81)
         _6_x_Mk_81 = (8, WeaponsA7ECII._6_x_Mk_81)
         _3_x_Mk_82 = (8, WeaponsA7ECII._3_x_Mk_82)
